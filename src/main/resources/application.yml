@@ -3,9 +3,9 @@ spring:
     name: teacher-reading-portal
 
   datasource:
-    url: jdbc:postgresql://dpg-d977jomq1p3s738i4ncg-a:5432/teacherreadingportal
-    username: db_user
-    password: SAYcadytv0wDYH10Fy9KjXPJLAwomdBv
+    url: jdbc:postgresql://dpg-da8uo495efls73a4nvd0-a:5432/teacher_reading_portal
+    username: teacher_reading_portal_user
+    password: HPSfQgfk8OX9dcPt2vFgObDuGxPahDRM
 
   jpa:
     hibernate:
